@@ -15,7 +15,7 @@ function toggleFaq(button) {
             item.classList.remove("faq--open");
         }
     });
-    
+
     clickedItem.classList.toggle("faq--open");
 }
 
@@ -27,6 +27,7 @@ const testimonials = [
         role: "Director, Delos Inc.",
         photo: "./assets/photo-1494790108377-be9c29b29330.avif"
     },
+    
     {
         heading: "Love the Developer Experience and Design Principles !",
         quote: "Sinor Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.",
